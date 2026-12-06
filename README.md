@@ -300,3 +300,7 @@ Bu proje **MIT Lisansı** altındadır. Katkıda bulunmak için [CONTRIBUTING.md
 [![Made with ❤️](https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F-pink?style=for-the-badge)](https://github.com/bahattinyunus)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
