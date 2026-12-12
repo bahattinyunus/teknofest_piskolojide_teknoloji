@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-psikoloji-teknolojileri-umut`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -17,8 +21,8 @@
 [![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen.svg?style=for-the-badge)](https://github.com/bahattinyunus)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 
-[![Stars](https://img.shields.io/github/stars/bahattinyunus/teknofest_piskolojide_teknoloji?style=social)](https://github.com/bahattinyunus/teknofest_piskolojide_teknoloji)
-[![Forks](https://img.shields.io/github/forks/bahattinyunus/teknofest_piskolojide_teknoloji?style=social)](https://github.com/bahattinyunus/teknofest_piskolojide_teknoloji)
+[![Stars](https://img.shields.io/github/stars/bahattinyunus/teknofest-psikoloji-teknolojileri-umut?style=social)](https://github.com/bahattinyunus/teknofest-psikoloji-teknolojileri-umut)
+[![Forks](https://img.shields.io/github/forks/bahattinyunus/teknofest-psikoloji-teknolojileri-umut?style=social)](https://github.com/bahattinyunus/teknofest-psikoloji-teknolojileri-umut)
 
 </div>
 
@@ -140,7 +144,7 @@ Proje, kanıta dayalı psikolojik çerçeveler üzerine inşa edilmiştir:
 ## 📁 Depo Yapısı (Repository Structure)
 
 ```bash
-teknofest_piskolojide_teknoloji/
+teknofest-psikoloji-teknolojileri-umut/
 ├── 📁 configs/           # YAML/JSON sistem konfigürasyonları (model parametreleri, eşik değerleri)
 ├── 📁 data/
 │   ├── raw/              # Ham psikometrik veri setleri
@@ -179,8 +183,8 @@ teknofest_piskolojide_teknoloji/
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/bahattinyunus/teknofest_piskolojide_teknoloji.git
-cd teknofest_piskolojide_teknoloji
+git clone https://github.com/bahattinyunus/teknofest-psikoloji-teknolojileri-umut.git
+cd teknofest-psikoloji-teknolojileri-umut
 
 # 2. Sanal ortam oluşturun (önerilen)
 python -m venv venv
